@@ -1,16 +1,18 @@
-## Hi there 👋
+# hi, i'm fredinho 👋
 
-<!--
-**zedazi/zedazi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i build small, crafted iOS apps from pipa, brazil — one stroke a day · 一日一歩
 
-Here are some ideas to get you started:
+### shipped
+| app | what it does |
+|---|---|
+| [Kasure](https://apps.apple.com/us/app/kasure/id6807972221) | a daily one-stroke logic puzzle in sumi-e ink |
+| [Chapadão](https://apps.apple.com/app/id6799108963) | should i paddle out right now, and where? — surf verdicts for pipa |
+| [Somar](https://apps.apple.com/app/id6761507037) | a mandala meditation app |
+| Swiss Fund | a daily allowance budget, built for taco 🐕 |
+| Clockroom | the bathroom-break salary timer |
+| Bichinho · Z-Nomads | a pocket pet · a packing app for nomads |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### elsewhere
+🌐 [freddybuilds.io](https://freddybuilds.io) · 𝕏 [@Freddybuilds](https://x.com/Freddybuilds)
+
+<sub>code lives in private repos — the apps are the portfolio.</sub>
